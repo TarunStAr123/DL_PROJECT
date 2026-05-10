@@ -1,0 +1,6 @@
+metric,value
+dice,0.992024
+iou,0.984470
+precision,0.991234
+recall,0.993102
+hausdorff95,0.031716

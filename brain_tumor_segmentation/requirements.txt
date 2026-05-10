@@ -1,0 +1,44 @@
+
+# ─────────────────────────────────────────────────────────────────
+# requirements.txt
+# Text-Guided Brain Tumor Segmentation using Vision Language Models
+# ─────────────────────────────────────────────────────────────────
+
+# Core DL
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Medical image segmentation backbone
+segmentation-models-pytorch>=0.3.3
+
+# CLIP / Vision-Language
+open-clip-torch>=2.20.0
+transformers>=4.35.0
+
+# Image processing
+albumentations>=1.3.1
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Scientific computing
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Medical imaging (NIfTI support – kept for compatibility)
+nibabel>=5.1.0
+
+# Data handling
+pandas>=2.0.0
+tqdm>=4.65.0
+
+# Experiment tracking
+tensorboard>=2.14.0
+
+# Utilities
+PyYAML>=6.0

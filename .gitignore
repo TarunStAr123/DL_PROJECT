@@ -1,0 +1,92 @@
+# ============================================================
+# Dataset directories (large binary/NIfTI files - NOT for VCS)
+# ============================================================
+IMAGES_BRATS/
+TEXT_BRATS/
+
+# ============================================================
+# Model checkpoints and saved weights
+# ============================================================
+brain_tumor_segmentation/outputs/checkpoints/
+brain_tumor_segmentation/outputs/models/
+*.pth
+*.pt
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# ============================================================
+# Generated outputs (plots, logs, reports PDFs)
+# ============================================================
+brain_tumor_segmentation/outputs/logs/
+brain_tumor_segmentation/outputs/results/
+brain_tumor_segmentation/outputs/plots/
+brain_tumor_segmentation/outputs/visualizations/
+brain_tumor_segmentation/outputs/ablation/
+brain_tumor_segmentation/outputs/gradcam/
+brain_tumor_segmentation/outputs/tsne/
+brain_tumor_segmentation/outputs/error_analysis/
+brain_tumor_segmentation/reports/*.pdf
+brain_tumor_segmentation/reports/*.aux
+brain_tumor_segmentation/reports/*.log
+brain_tumor_segmentation/reports/*.out
+brain_tumor_segmentation/reports/*.toc
+brain_tumor_segmentation/reports/*.synctex.gz
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ============================================================
+# Jupyter Notebooks checkpoints
+# ============================================================
+.ipynb_checkpoints/
+
+# ============================================================
+# IDEs and editors
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ============================================================
+# OS files
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Wandb / MLflow / experiment tracking
+# ============================================================
+wandb/
+mlruns/
+mlartifacts/
+
+# ============================================================
+# Misc large files
+# ============================================================
+*.nii
+*.nii.gz
+*.mha
+*.nrrd
+*.zip
+*.tar.gz
+*.rar
